@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Decky Loader Performance Plugins for Smoother Games</title>
+<meta name="description" content="Decky Loader performance plugins for Steam Deck: smoother frame rates, better battery life, PowerTools tuning, and safe settings that actually help.">
+<style>*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:1.65;background:#E6EBF0;color:#222}header{background:#101418;color:#fff;padding:18px 20px}header .site{font-family:Georgia,serif;font-size:20px;font-weight:bold;margin-bottom:10px}nav a{color:#fff;text-decoration:none;margin-right:16px;font-size:15px}nav a:hover{text-decoration:underline}.wrap{max-width:1100px;margin:0 auto;display:flex;gap:20px;padding:20px}aside{width:250px;flex-shrink:0;background:#EDF2F7;padding:18px;border-radius:8px;height:fit-content}aside h2{font-family:Georgia,serif;font-size:18px;border-bottom:3px solid #66C0F4;padding-bottom:6px}aside ul{list-style:none;padding:0}aside li{margin:8px 0}aside a{color:#14507a;text-decoration:none}main{background:#fff;padding:26px;border-radius:8px;flex:1;min-width:0}h1,h2,h3{font-family:Georgia,serif}h1{font-size:32px;border-bottom:4px solid #66C0F4;padding-bottom:10px}h2{font-size:24px;border-bottom:3px solid #66C0F4;padding-bottom:6px;margin-top:28px}h3{font-size:19px;margin-top:20px}img{width:100%;border-radius:10px}footer{background:#101418;color:#fff;padding:18px 20px;text-align:center}footer a{color:#fff;margin:0 10px;text-decoration:none;font-size:15px}@media(max-width:800px){.wrap{flex-direction:column}aside{width:auto}}</style>
+</head>
+<body>
+<header>
+<div class="site">Best Decky Loader Plugins to Install</div>
+<nav><a href="index.html">Plugin Guide</a><a href="performance-plugins.html">Performance</a><a href="theme-plugins.html">Themes</a><a href="utility-plugins.html">Utilities</a><a href="audio-plugins.html">Audio</a></nav>
+</header>
+<div class="wrap">
+<aside>
+<h2>In this guide</h2>
+<ul>
+<li><a href="index.html">Best Plugins</a></li>
+<li><a href="performance-plugins.html">Performance Plugins</a></li>
+<li><a href="theme-plugins.html">Theme Plugins</a></li>
+<li><a href="utility-plugins.html">Utility Plugins</a></li>
+<li><a href="audio-plugins.html">Audio Plugins</a></li>
+</ul>
+<h2>More guides</h2>
+<ul>
+<li><a href="https://alexmorgan1.codeberg.page/decky-loader-guide-2/">Decky plugin guide on Codeberg</a></li>
+<li><a href="https://decky-loader-guide-2.netlify.app/">Decky plugin guide on Netlify</a></li>
+<li><a href="https://alexmorgan2001.github.io/decky-loader-guide/">Decky plugin guide on GitHub</a></li>
+</ul>
+</aside>
+<main>
+<h1>Decky Loader Performance Plugins for Smoother Games</h1>
+<img src="images/performance-plugins.jpg" alt="Decky Loader Performance Plugins for Smoother Games">
+<p>Performance plugins are the main reason many owners install <a href="https://decky-loader.com/">Decky Loader</a> in the first place. SteamOS already includes a frame rate limiter, a TDP slider, and per-game performance profiles, but plugins go further: they expose deeper CPU and GPU controls, pause games automatically in the background, and help you find the settings that give smooth play without wasting battery. Used carefully, they turn a stuttery game into a steady one and stretch a single charge noticeably further.</p>
+<p>The key word is carefully. Performance tuning rewards small, tested changes and punishes random slider-dragging. This guide explains what the main tools actually do, which settings help most games, and how to build a safe routine you can repeat for every title in your library.</p>
+<h2>How Performance Plugins Help</h2>
+<p>Most Steam Deck performance problems come from three sources: the CPU and GPU competing for a limited power budget, a game running faster than the screen needs, and background work stealing resources. Performance plugins attack each source. Deeper tuning tools let you decide how many CPU threads a game may use and how power is shared. Frame rate controls keep output matched to the display. Pause and storage tools stop wasted work, from games simulating in the background to shader caches filling the drive.</p>
+<p>No plugin can make a demanding game run like a lightweight one, and honest expectations matter. What plugins can do is remove waste. A game capped at a stable frame rate with the right thread settings often feels smoother than the same game bouncing between higher and lower rates, and it usually uses less power doing it.</p>
+<h2>PowerTools: The Main Tuning Plugin</h2>
+<p>PowerTools is the best-known performance plugin, and for good reason. It adds controls that SteamOS hides, including CPU thread settings, SMT toggling, and GPU clock limits. Some games, especially older titles and certain emulators, run better with fewer threads or SMT disabled, because their engines handle a small number of fast cores better than many slower ones. Other games prefer the opposite. PowerTools lets you test both and save the result per game.</p>
+<p>Start with one change at a time. Pick a game with uneven frame pacing, note the current frame rate in a busy scene, then adjust a single setting and return to the same scene. If frame times improve, keep the change; if not, undo it. Avoid voltage controls unless you fully understand them, since unstable voltage can crash games and corrupt saves. The thread and clock options alone deliver most of the benefit with far less risk.</p>
+<h2>Balancing Frame Rate and Battery Life</h2>
+<p>The built-in frame rate limiter remains your strongest battery tool, and plugins work best alongside it rather than replacing it. A steady 30 or 40 frames per second looks far better than an unstable 60, and the Deck uses much less power holding the lower target. Pair the limiter with a modest TDP cap for lighter games, then raise power only when a scene genuinely needs it. Per-game profiles make this painless: set each title once, and SteamOS remembers your choices.</p>
+<p>Watch frame times, not just the headline frame rate. A game averaging 50 frames per second with constant dips feels worse than a locked 40. If dips persist, lower the heaviest graphics options first, usually shadows, reflections, and draw distance, before reaching for deeper tuning. Plugins refine a good baseline; they cannot rescue settings that overwhelm the hardware.</p>
+<p>For the installer, release notes, and plugin background, start at <a href="https://decky-loader.com/">https://decky-loader.com/</a> and then open the store inside the Quick Access Menu to install the tools described here.</p>
+<h2>Pause Games and Background Savings</h2>
+<p>Pause Games is a small plugin with an outsized effect. Many titles keep simulating when you open the Steam menu, check a guide, or suspend to do something else, draining battery and sometimes advancing timers or enemies. Pause Games freezes the process when the game loses focus and resumes it cleanly when you return. On a handheld that is constantly picked up and put down, that behaviour saves both battery and frustration.</p>
+<p>Combine it with sensible habits: close downloads before launching a demanding game, and avoid leaving several heavy titles suspended at once. Background savings rarely show up in benchmark charts, but they are often the difference between finishing a session and watching the battery warning appear.</p>
+<h2>Storage, Shaders, and Loading Stutters</h2>
+<p>A nearly full drive can cause its own problems. Shader caches grow over time, and when internal storage runs low, games may stutter while compiling effects or fail to install updates cleanly. Storage-cleaning plugins show which caches and compatibility files are consuming space, so you can reclaim gigabytes without guessing. Review the list before deleting, keep caches for games you play weekly, and clear leftovers from titles you removed long ago.</p>
+<p>MicroSD cards deserve the same attention. A slow or nearly full card can add loading hitches that look like performance problems. Keep demanding games on internal storage where possible, and let lighter titles live on the card.</p>
+<h2>A Safe Tuning Routine</h2>
+<p>Use the same order for every game. First set resolution and graphics options for a stable frame rate. Second, apply the frame limiter and a TDP cap that holds that rate. Third, test one PowerTools change, such as thread count, in a repeatable scene. Fourth, enable Pause Games and confirm resume works. Write down what helped, even briefly, because a note like "SMT off, 40 fps cap" saves you repeating the whole process after an update resets something.</p>
+<p>If a game crashes after tuning, undo the last change before touching anything else. That single rule prevents most tuning headaches and keeps your Deck dependable.</p>
+<h2>Frequently Asked Questions</h2>
+<h3>Which performance plugin should I install first?</h3>
+<p>Install Pause Games first for an instant, risk-free benefit, then add PowerTools when you are ready to tune individual games. Pause Games needs no configuration, while PowerTools rewards patient testing. Together they cover background waste and active tuning.</p>
+<h3>Does disabling SMT always improve performance?</h3>
+<p>No. Some games and emulators run smoother with SMT off, while modern multi-threaded titles often prefer it on. Test in a repeatable scene and keep whichever setting gives steadier frame times. Save the result in a per-game profile so other titles are unaffected.</p>
+<h3>What frame rate target gives the best battery life?</h3>
+<p>A locked 30 frames per second gives the longest battery life, while 40 is a popular middle ground on the Deck's display because it feels smoother and still saves power compared with 60. Choose the lowest target that still feels good in that particular game.</p>
+<h3>Can performance plugins damage my Steam Deck?</h3>
+<p>Normal thread, clock, and limiter settings are safe and reversible. Risk comes from extreme voltage changes or ignoring crashes. Stay within the standard controls, change one setting at a time, and undo anything that causes instability.</p>
+<h3>Why does my game stutter even at a high frame rate?</h3>
+<p>Stutter usually means uneven frame times rather than a low average. Causes include shader compilation, a full drive, background downloads, or graphics settings that spike in busy scenes. Cap the frame rate, clear old caches, and lower shadow or reflection settings first.</p>
+<h3>Do I need PowerTools if I already use the TDP slider?</h3>
+<p>Many owners are happy with the built-in slider alone. PowerTools adds thread and GPU controls that help specific games, especially older titles and emulators. Install it if you enjoy per-game tuning; skip it if the standard controls already meet your needs.</p>
+</main>
+</div>
+<footer><a href="index.html">Plugin Guide</a><a href="performance-plugins.html">Performance</a><a href="theme-plugins.html">Themes</a><a href="utility-plugins.html">Utilities</a><a href="audio-plugins.html">Audio</a></footer>
+</body>
+</html>
